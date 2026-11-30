@@ -28,6 +28,13 @@
     f.addEventListener("submit", function () { track("form"); });
   });
 
+  /* ---------- Origen del anuncio (UTM) en el formulario ---------- */
+  ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) {
+    var v = new URLSearchParams(location.search).get(k);
+    try { if (v) sessionStorage.setItem(k, v); else v = sessionStorage.getItem(k); } catch (e) {}
+    if (v) document.querySelectorAll('input[type="hidden"][name="' + k + '"]').forEach(function (i) { i.value = v; });
+  });
+
   /* ---------- Aparición al hacer scroll ---------- */
   var rv = document.querySelectorAll(".rv");
   if ("IntersectionObserver" in window) {
@@ -97,7 +104,7 @@
   var btn = document.getElementById("lang");
   if (btn) {
     var D = { es: {
-      eta: "Disponible ahora · Llegada promedio 30–45 min",
+      eta: "Disponible ahora · Despacho móvil rápido 24/7",
       h1: "¿Llanta reventada en la I-95? Vamos a ti, 24/7.",
       lead: "Reparación y cambio móvil de llantas en Richmond, VA. Tractocamiones, trailers, camiones de caja y maquinaria pesada, y también carros, pickups y SUV. Todas las medidas y marcas. Contestamos de día y de noche.",
       h1a: "¿Llanta ponchada? ¿Reventón?",
