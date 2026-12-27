@@ -9,6 +9,30 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/semi-truck-tire-repair-norfolk-va/*"
+  to = "/truck-tire-repair-i-64-richmond-va/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/semi-truck-tire-repair-virginia-beach-va/*"
+  to = "/truck-tire-repair-i-64-richmond-va/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/semi-truck-tire-repair-newport-news-va/*"
+  to = "/truck-tire-repair-i-64-richmond-va/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/semi-truck-tire-repair-charlottesville-va/*"
+  to = "/truck-tire-repair-i-64-richmond-va/"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
